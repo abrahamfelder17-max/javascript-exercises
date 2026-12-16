@@ -1,4 +1,7 @@
-const fibonacci = function() {
+const fibonacci = function(number) {
+    if (number <= 0 || !Number.isInteger(number)) {
+        return "OOPS";
+    }
 
 };
 
